@@ -1,0 +1,292 @@
+@import "theme";
+
+.header-container{
+    margin-top: 50px !important;
+    margin: auto;
+    width: 90%;
+    opacity: .99;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+
+    @media @lg-or-bigger {
+        margin-top: 50px !important;
+        // flex-direction: row;
+        width: 100%;
+    }
+}
+
+.header  {
+    z-index: 12;
+    width: 100%;
+    font-size: 16px;
+    color: black !important;
+    font-weight: 200;
+    text-align: start;
+    margin: auto;
+    @media @md-or-bigger {
+        width: 80%;
+        font-size: 20px;
+    }
+    &.desktop-only {
+        display:none;
+        @media @md-or-bigger {
+            display: block;
+        }
+    }
+
+}
+
+.bolded {
+    font-weight: 700 !important;
+}
+
+.e-book-lp {
+    position: absolute;
+    top: 13vh;
+    right: 5%;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 0px 23px 0px rgba(255,255,255,0.94);
+    z-index: 9;
+    @media @md-or-smaller {
+        top: 5%;
+        max-width: 90%;
+        margin: auto;
+        box-shadow: 0px 0px 23px 0px rgba(0,0,0,0.94);
+    }
+}
+
+.e-book--title {
+    margin-top: 0.4em;
+    font-size: 30px !important;
+    @media @md-or-smaller {
+        font-size: 22px !important;
+        line-height: 25px !important;
+    }
+}
+.e-book--offset {
+    margin-top: 100px;
+    @media @md-or-smaller {
+        margin-top: 180px;
+    }
+}
+
+.walk-in-lp {
+    position: absolute;
+    top: 13vh;
+    right: 5%;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 0px 23px 0px rgba(255,255,255,0.94);
+    z-index: 9;
+    @media @md-or-smaller {
+        top: 10%;
+        max-width: 90%;
+        margin: auto;
+        box-shadow: 0px 0px 23px 0px rgba(0,0,0,0.94);
+    }
+}
+
+
+
+.advantage_heading{
+    background: #393F47;
+    text-align: center;
+    padding: 50px 100px 40px 100px;
+    width: 100%;
+
+    .advantage_heading_main {
+        padding: 0 5%;
+        color: #fff !important;
+        font-weight: 300 !important;
+        letter-spacing: normal;
+        line-height: 45px;
+        font-size: 45px;
+    }
+    @media only screen and (max-width: 1199px) and (min-width: 992px) {
+
+        padding: 40px 5%;
+
+        .advantage_heading_main {
+            padding: 0 5%;
+        }
+    }
+    @media only screen and (min-width: 1200px) {
+        .advantage_heading_main {
+            padding: 0 5%;
+        }
+    }
+
+    @media only screen and (max-width: 991px) {
+
+            padding: 40px 5%;
+
+    }
+
+    .advantage_description{
+        color:#ffffff;
+        padding: 0 10%;
+    }
+
+}
+
+
+.advantage_col {
+
+    @media (max-width: 991px) {
+        min-width: 100%;
+    }
+
+    .advantage_box {
+        display: flex;
+        justify-content: flex-end;
+        flex-direction: column;
+        min-height: 564px;
+        width: auto;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+
+        .advantage_section {
+            /*display: flex;
+            justify-content: flex-end;
+            flex-direction: column;*/
+            max-height: 226px;
+            min-height: 226px;
+            width: auto;
+            overflow: hidden;
+            /*background-color: #000000;
+            opacity: 0.5;*/
+            background-color: rgba(0, 0, 0, .5);
+            -webkit-transition: min-height 1s;
+            -moz-transition: min-height 1s;
+            -ms-transition: min-height 1s;
+            -o-transition: min-height 1s;
+            transition: min-height 1s;
+
+            &:hover, &:active {
+                background-image: url("../images/red-block-PS-export.png");
+                background-repeat: repeat;
+                opacity: 0.8;
+                /*background-color: #A02F2B;
+                mix-blend-mode: multiply;
+                opacity: 1;*/
+                min-height: 318px;
+
+                a {
+                    opacity: 1 !important;
+                }
+            }
+
+            .advantage_content {
+                color: #ffffff;
+                padding: 20px;
+
+                h2 {
+                    color: #ffffff;
+                }
+
+                h3 {
+                    color: #ffffff;
+                }
+
+                p {
+                    padding-bottom: 25px;
+                }
+
+                a {
+                    display: block;
+                    position: relative;
+                    width: 100%;
+                    color: #ffffff;
+                    padding-bottom: 20px;
+                    opacity: 0;
+
+                    &::after {
+                        font-family: "Font Awesome 6 Free";
+                        font-size: 1.5em;
+                        font-weight: 900;
+                        content: "\f144";
+                        position: absolute;
+                        top: -5px;
+                        right: 0;
+                        //padding-bottom: 2px;
+                    }
+
+                }
+            }
+        }
+    }
+}
+.custom-homes_image__wrapper{
+    width: 100%;
+    height: 100%;
+    position: relative;
+
+    .image-wrapper{
+        min-height: 304px;
+    }
+}
+
+.custom-homes-1{
+    background-color: #b11f28;
+
+}
+
+.custom-homes-4{
+    a{
+        display: table-cell;
+        width: 100%;
+
+        &::before{
+            font-family: "Font Awesome 6 Free";
+            font-size: 1.5em;
+            font-weight: 900;
+            content: "\f144";
+            padding-right: 20px;
+            vertical-align: middle;
+        }
+
+    }
+}
+
+.custom-homes-5{
+    background-color: #002C57;
+}
+
+
+
+.custom-homes-1, .custom-homes-5{
+    color: #ffffff;
+
+    a{
+        display: table-cell;
+        width: 100%;
+        color: #ffffff;
+
+        &::before{
+            font-family: "Font Awesome 6 Free";
+            font-size: 1.5em;
+            font-weight: 900;
+            content: "\f144";
+            padding-right: 20px;
+            vertical-align: middle;
+        }
+
+    }
+}
+
+.custom-homes-1, .custom-homes-4, .custom-homes-5{
+     padding:30px 60px;
+}
+
+
+.red-bg{
+    height: 15px;
+    width: 100%;
+    background-color: #b11f28;
+}

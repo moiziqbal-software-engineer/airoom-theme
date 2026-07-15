@@ -1,0 +1,101 @@
+@import "theme";
+
+.michael_bennett{
+  @primary-color: #997746;
+
+  a{
+    color: @primary-color;
+  }
+
+  ::selection {
+    background: #333F48;
+  }
+  ::-moz-selection {
+    background: #333F48;
+  }
+
+  .ant-btn-primary {
+    background-color: @primary-color;
+    border-color: @primary-color;
+  }
+
+  .red-bg, .custom-homes-1 {
+    background-color: @primary-color;
+  }
+
+  .custom-homes-1, .custom-homes-5{
+    align-content: center;
+    a{
+      color: #ffffff;
+    }
+  }
+
+  .custom-homes-4{
+    align-content: center;
+  }
+
+  .custom-homes-5{
+    background-color: #333F48;
+  }
+
+
+  .airoom-header.scrolled .ant-menu-item a {
+    &.active,
+    &:hover {
+      color: @primary-color !important;
+    }
+  }
+
+  .advantage_col .advantage_box .advantage_section:hover{
+    background-image: url("../images/gold-block-PS-export.png");
+    min-height: 288px;
+  }
+
+  .mobile-menu-drawer nav > ul > li.menu-item-has-children > span:after{
+    background-image: url("../images/right-arrow-gold.svg");
+  }
+
+  .airoom-header .airoom-header__desktop-menu li:hover > ul.sub-menu li a:hover,
+  .blog-nav-container ul.blog-nav li:hover > ul.sub-menu li a:hover{
+    background: @primary-color;
+  }
+
+  .primaryNavSearchToggle .search-toggle img,
+  .airoom-search-form form .search-wrap button img{
+    background-image: url("../images/search-icon-gold.svg");
+  }
+
+  .footer__background-logo {
+    display: none;
+  }
+
+  .footer__address a img{
+    background-image: url("../images/map-pin-gold.svg");
+  }
+
+  .airoom-header .phone-icon {
+    background-image: url("../images/phone-mobile-gold.svg");
+  }
+
+  .bbb{
+    display: none;
+  }
+
+  .form {
+    div.wpforms-container-full {
+
+      button[type=submit] {
+        background-color: @primary-color !important;
+      }
+
+      .wpforms-required-label {
+        color: @primary-color !important;
+      }
+    }
+  }
+
+  .top-left-nav ul a, .top-right-nav a, .blog-nav-container ul.blog-nav li a {
+    font-size: 16px;
+  }
+
+}

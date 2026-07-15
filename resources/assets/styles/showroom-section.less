@@ -1,0 +1,140 @@
+@import "theme";
+
+/*.showroom {
+  margin-top: 100px;
+
+  @media @lg-or-bigger {
+    margin-top: 160px;
+  }
+}*/
+
+.showroom__reverse-mobile {
+  @media @md-or-smaller {
+    flex-flow: column-reverse;
+  }
+}
+
+.showroom-1 {
+  background: @black;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px 30px;
+
+  h1 {
+    color: @white !important;
+  }
+
+  p {
+    color: @white;
+    font-size: 15px;
+  }
+
+  @media @sm-only {
+    padding: 60px 50px;
+  }
+
+  @media @md-only {
+    padding: 60px 80px;
+  }
+
+  @media @lg-only {
+    padding: 60px 90px;
+  }
+
+  @media @xl-or-bigger {
+    padding: 60px 120px;
+  }
+}
+
+.showroom-2 {
+  display: flex;
+  flex-direction: column;
+  z-index: 1;
+
+  @media @sm-or-bigger {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+  }
+}
+.showroom__img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  // max-width: 400px;
+  object-fit: cover;
+}
+
+.showroom-3 {
+  text-align: center;
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+.showroom-4 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  background: #ebebeb;
+  padding: 70px 0 20px 0;
+
+  @media @sm-or-bigger {
+    flex-direction: row;
+    flex-wrap: nowrap;
+  }
+
+  .showroom-4__dots {
+    position: absolute;
+    top: -80px;
+    right: 50px;
+
+    @media @md-or-smaller {
+      display: none;
+    }
+  }
+
+  .showroom__contact {
+    transition: transform .2s;
+
+    &:hover {
+      transform: scale(1.1);
+    }
+  }
+}
+
+.showroom__contact {
+  display: flex;
+  flex-direction: column;
+  height: 140px;
+  width: 160px;
+  align-items: center;
+  justify-content: flex-start;
+  margin-bottom: 40px;
+
+  &:hover {
+    cursor: pointer;
+  }
+}
+.showroom__contact--icon {
+  min-height: 70px;
+}
+.showroom__contact--title {
+  font-size: 15px;
+  font-weight: bold;
+  color: #151A44;
+}
+.showroom__contact--description {
+  font-size: 15px;
+  color: #151A44;
+  text-align: center;
+
+  a {
+    color: #151A44;
+  }
+}

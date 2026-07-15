@@ -1,0 +1,48 @@
+@import "../../theme";
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+//Adjust form-control
+.form-control{
+  width: 100%;
+}
+
+//Adjust all of the textarea with this class
+.textarea-sizing {
+  min-height: 250px;
+}
+
+.mce-edit-area {
+  iframe {
+    min-height: 200px;
+  }
+}
+
+//Buttons
+.btn {
+  padding: 8px 10px;
+  text-transform: uppercase;
+  min-width: 75px;
+  display: inline-block;
+  text-decoration: none;
+  text-align: center;
+  font-size: 0.9em;
+
+  &.upload {
+    background-color: @blue;
+    color: @white;
+  }
+
+  &.reset {
+    background-color: darken(@grey, 35%);
+    color: @white;
+  }
+
+  &:focus {
+    outline: none;
+    box-shadow: none;
+  }
+}

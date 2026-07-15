@@ -1,0 +1,56 @@
+@import 'theme';
+
+.page-template-template-smaller-banner, .page-template-template-smaller-banner-with-full-width{
+
+  .carousel-full-screen {
+    max-height: 400px;
+  }
+
+  .landing{
+
+    @media @lg-or-bigger {
+      // background: tomato;
+      max-height: 400px;
+      /*overflow: hidden;*/
+    }
+
+  }
+
+  .fs-carousel__image {
+    height: 400px;
+
+    @media only screen and (max-width: @screen-xs) {
+      height: 60vh;
+    }
+
+    @media only screen and (min-width: @screen-xs) and (max-width:  @screen-lg) {
+      height: 55vh;
+    }
+
+
+  }
+
+  .header-ovelay__bottom {
+    background: linear-gradient(0deg, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 30%);
+  }
+
+  .header-content-wrapper {
+    .form {
+      bottom: auto;
+      top: -300px;
+
+      @media screen and (max-width: 1199px) {
+        display: none;
+      }
+    }
+
+    .form-mobile{
+      @media screen and (max-width: 1199px) {
+        display: block;
+      }
+    }
+
+  }
+
+}
+

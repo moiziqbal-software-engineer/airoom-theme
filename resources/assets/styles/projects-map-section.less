@@ -1,0 +1,167 @@
+@import "theme";
+
+.p-map {
+  margin-top: 100px;
+  position: relative;
+
+  @media @lg-or-bigger {
+    margin-top: 150px;
+  }
+}
+
+.p-map__dots-top {
+  position: absolute;
+  z-index: 1;
+  left: -100px;
+  bottom: 29%;
+  opacity: .3;
+
+  @media @md-or-smaller {
+    display: none;
+  }
+}
+
+.p-map__dots-bottom {
+  position: absolute;
+  z-index: 1;
+  left: -100px;
+  bottom: 5%;
+
+  @media @md-or-smaller {
+    display: none;
+  }
+}
+
+.p-map__heading-wrapper {
+  background: #ebebeb;
+  padding: 50px 0 270px 0;
+
+  @media @lg-or-bigger {
+    padding: 100px 0 270px 0;
+  }
+}
+.p-map__heading--sub {
+  color: @primary-color;
+  font-size: 20px;
+  font-weight: bold;
+}
+h2.p-map__heading--main {
+  color: #151A44 !important;
+}
+
+.p-map__heading--description-row {
+  @media @md-or-smaller {
+    flex-direction: column-reverse;
+  }
+
+  @media @lg-or-bigger {
+    flex-direction: row;
+  }
+}
+
+.p-map__heading--description {
+  padding-right: 10%;
+
+  @media @md-or-smaller {
+    margin-top: 20px;
+    padding-left: 5%;
+  }
+
+  @media @lg-only {
+    padding-right: 70px;
+  }
+  @media @xl-or-bigger {
+    padding-right: 140px;
+  }
+}
+
+.p-map__heading--ctas {
+  button {
+    margin: 0 8px;
+
+    @media @lg-or-bigger {
+      width: 180px;
+    }
+  }
+  a {
+    margin: auto;
+
+    @media @lg-or-bigger {
+      width: 180px;
+    }
+  }
+
+  .phone-href {
+    color: @white;
+    background: #1B1B1B;
+    border-color: #1B1B1B;
+    font-weight: bold;
+    padding: 15px 20px;
+
+    @media @lg-or-bigger {
+      width: 180px;
+      padding: 15px 27px;
+    }
+
+    img {
+      margin-right: 5px;
+    }
+  }
+}
+
+.pms__map-section {
+  margin-top: -220px;
+
+  .ant-col {
+    text-align: center;
+  }
+}
+.pms__map-placeholder {
+  width: 100%;
+  height: auto;
+  cursor: pointer;
+}
+.map-legend{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+
+///MBSP Section styles
+
+.mbsp-section{
+  &__cta {
+    margin-top: 20px;
+    a {
+      width: 180px;
+    }
+    @media @md-or-smaller {
+      display: none;
+    }
+  }
+  &__cta-right {
+    a {
+      margin: auto;
+
+      @media @lg-or-bigger {
+        display: none;
+      }
+    }
+  }
+  &__logo {
+    margin-top: 5px !important;
+    background: rgb(0,0,0);
+    background: radial-gradient(circle, rgba(0,0,0,0.5956757703081232) 0%, rgba(0,0,0,0.16150210084033612) 100%);
+    box-shadow: 0px 0px 27px 3px rgba(0,0,0,0.5956757703081232);
+    img{
+      max-width: 300px;
+      padding: 10px;
+    }
+    @media @md-or-smaller {
+      display: none;
+    }
+  }
+}
+

@@ -1,0 +1,12 @@
+[07-Oct-2025 05:55:44 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "AIROOM_URI" in /home/customer/www/airoom.com/public_html/wp-content/themes/airoom/resources/views/snippets/home_page/banner2.php:80
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/airoom.com/public_html/wp-content/themes/airoom/resources/views/snippets/home_page/banner2.php on line 80
+[07-Oct-2025 05:56:01 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "AIROOM_URI" in /home/customer/www/airoom.com/public_html/wp-content/themes/airoom/resources/views/snippets/home_page/banner2.php:80
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/airoom.com/public_html/wp-content/themes/airoom/resources/views/snippets/home_page/banner2.php on line 80
+[07-Oct-2025 05:56:17 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "AIROOM_URI" in /home/customer/www/airoom.com/public_html/wp-content/themes/airoom/resources/views/snippets/home_page/banner2.php:80
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/airoom.com/public_html/wp-content/themes/airoom/resources/views/snippets/home_page/banner2.php on line 80

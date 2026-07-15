@@ -1,0 +1,361 @@
+@import "../../theme";
+
+body {
+
+  &.airoom-options-area {
+    #wpcontent {
+      padding-left: 0;
+
+      #wpbody-content {
+        padding-bottom: 40px;
+      }
+    }
+
+    .airoom-wrap {
+      form#airoom-control {
+        header {
+          width: 100%;
+
+          .airoom-info {
+            .airoom-framedata {
+              background-color: @light-black;
+
+              img {
+                max-width: 125px;
+                display: block;
+                margin: 0 auto;
+              }
+
+              .framework-info {
+                color: darken(@white, 15%);
+                font-weight: 300;
+                font-size: 0.95em;
+                margin: 10px 0 5px;
+                text-align: center;
+
+                span:first-child {
+                  padding-right: 3px;
+                }
+              }
+            }
+          }
+        }
+
+        .airoom-save {
+          background-color: darken(@grey, 5%);
+          border-top: solid thin darken(@grey, 10%);
+          border-bottom: solid thin darken(@grey, 10%);
+          position: relative;
+          text-align: right;
+          transition: all linear 0.2s;
+
+          .col-md-10 {
+            font-size:0;
+
+            .airoom-save-message {
+              display: inline-block;
+              margin-right: 10px;
+
+              .need-save {
+                position: relative;
+                padding-left: 15px;
+                font-size:13px;
+                display: none;
+
+                &:after {
+                  content: '';
+                  width: 8px;
+                  height: 8px;
+                  border-radius: 50%;
+                  background-color: #ff0000;
+                  position: absolute;
+                  left: 0;
+                  top: 50%;
+                  transform-origin: 50% 50%;
+                  transform: translateY(-50%);
+                }
+
+                &:before {
+                  content: '';
+                  width: 8px;
+                  height: 8px;
+                  position: absolute;
+                  background-color: #ff0000;
+                  border-radius: 50%;
+                  top: 50%;
+                  left: 0;
+                  transform-origin: 50% 50%;
+                  animation-name: bubble;
+                  animation-duration: 2s;
+                  animation-iteration-count: infinite;
+                }
+              }
+            }
+
+            button {
+              cursor: pointer;
+              padding: 6px 22px;
+              font-size: 14px;
+              background-color: transparent;
+              color: lighten(@black, 30%);
+
+              i {
+                margin-right: 10px;
+              }
+
+              &:focus {
+                outline: none;
+                box-shadow: none;
+              }
+            }
+            button.save {
+              border-top: none;
+              border-left: none;
+              border-bottom: none;
+              border-right: solid thin darken(@grey, 10%);
+            }
+            button.reset {
+              border: none;
+            }
+          }
+
+          &.save-color {
+            background-color: @blue;
+
+            button.save {
+              background-color: darken(@grey, 5%);
+            }
+          }
+
+          &.reset-color {
+            background-color: @light-black;
+
+            button.reset {
+              background-color: darken(@grey, 5%);
+            }
+          }
+
+          .save-control{
+            position:absolute;
+            top:0;
+            right:0;
+            overflow: hidden;
+            display:flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            background-image: linear-gradient(to left, @blue, darken(@blue, 10%));
+            animation: background-slide 5s linear infinite;
+            background-size: 400% 400%;
+            color: @white;
+            width:0;
+            flex:0 0 0;
+            max-width:0;
+            padding:0;
+            transition: all linear 0.3s;
+
+            &.saving{
+              width:100%;
+              flex:0 0 100%;
+              max-width: 100%;
+            }
+          }
+        }
+
+        main {
+          .airoom-menu {
+            background-color: darken(@grey, 5%);
+            border-right: solid thin darken(@grey, 10%);
+            padding: 0;
+
+            &:after{
+              content: '';
+              background-color:darken(@grey, 5%);
+              position: absolute;
+              top:0;
+              left:0;
+              width:calc(100% + 1px);
+              height:100vh;
+              z-index: -1;
+              border-right: solid thin darken(@grey, 10%);
+            }
+
+            a {
+              text-decoration: none;
+
+              &.active:after{
+                content: '';
+                position:absolute;
+                right:-1px;
+                top:50%;
+                transform:translateY(-50%);
+                border-top:solid 8px transparent;
+                border-bottom:solid 8px transparent;
+                border-right:solid 8px #f1f1f1;
+              }
+
+              &:focus {
+                outline: none;
+                box-shadow: none;
+              }
+            }
+
+            > ul#airoom-menu {
+              margin: 0;
+
+              > li {
+                position: relative;
+                padding: 0 15px;
+
+                .sub-drop {
+                  position: absolute;
+                  top: 7px;
+                  right: 10px;
+                  cursor: pointer;
+                  padding:0 5px;
+                }
+
+                a {
+                  display: block;
+                  color: darken(@grey, 45%);
+                  font-size: 1.15em;
+                  padding: 8px 0;
+
+                  i {
+                    margin-right: 10px;
+                  }
+                }
+
+                ul.airoom-sub-menu {
+                  background-color: darken(@grey, 15%);
+                  margin: 0 -15px;
+                  padding: 0 15px;
+                  display: none;
+
+                  > li {
+                    margin-bottom: 0;
+                    position:relative;
+
+                    &:not(:last-child) {
+                      border-bottom: solid thin darken(@grey, 20%);
+                    }
+
+                    a {
+                      color: @black;
+                      padding: 8px 0;
+                      font-size: 0.95em;
+
+                      &.active:after{
+                        right: -16px;
+                      }
+                    }
+                  }
+                }
+
+                &:not(:last-child) {
+                  border-bottom: solid thin darken(@grey, 10%);
+                }
+              }
+            }
+          }
+
+          .airoom-content-wrap {
+            > div.airoom-content {
+              visibility: hidden;
+              opacity:0;
+              transition: opacity linear 0.3s;
+
+              &.hide {
+                display:none;
+              }
+
+              &.animated{
+                visibility: visible;
+              }
+
+              &.slideInUp{
+                opacity:1;
+              }
+
+
+              > div {
+                padding: 25px 15px;
+
+                &:not(:last-child) {
+                  border-bottom: solid thin darken(@grey, 10%);
+                }
+
+                .title {
+                  font-weight: bold;
+                  font-size: 1.05em;
+                  margin-bottom: 10px;
+                }
+
+                .description {
+                  font-size: 0.9em;
+                  color: lighten(@black, 40%);
+                }
+
+                .explanation{
+                  background-color: darken(@grey, 10%);
+                  border-radius: 5px;
+                  margin-bottom: 10px;
+                  padding: 15px;
+                }
+
+                .additional-description {
+                  margin-top: 10px;
+                  font-size: 0.9em;
+                }
+              }
+            }
+          }
+        }
+      }
+
+      .count-down{
+        position:fixed;
+        top:32px;
+        left:50%;
+        transform:translateX(-50%);
+        background-color:@grey;
+        color: @black;
+        text-align:center;
+        padding:25px 0;
+        width:450px;
+        display:none;
+      }
+    }
+
+    #wpfooter {
+      background-color: @light-black;
+      color: @white;
+    }
+  }
+}
+
+
+@keyframes bubble {
+  0% {
+    opacity: 1;
+    transform:translateY(-50%) scale(1);
+  }
+  100%{
+    transform:translateY(-50%) scale(2);
+    opacity: 0;
+  }
+}
+
+@keyframes background-slide {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}

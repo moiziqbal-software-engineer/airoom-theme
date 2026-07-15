@@ -1,0 +1,117 @@
+@import "../../theme";
+
+// Legacy post template styling
+main.single-post-template-legacy{
+  margin-top:100px;
+
+  .airoom-blog-single {
+    .single-image {
+      height: 350px;
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      margin-bottom: 20px;
+
+      &.locked{
+        position:relative;
+
+        &:after{
+          content: fa-content(@fa-var-lock);
+          @extend .fas;
+          position:absolute;
+          top:15px;
+          right:15px;
+          font-size:1.25em;
+          color: @white;
+        }
+      }
+    }
+
+    h3{
+      font-size:1.35em;
+      font-weight:bold;
+      margin-bottom:12px;
+    }
+
+    .single-meta{
+      font-size:@small_font;
+      margin-bottom:35px;
+
+      > div{
+        display:inline-block;
+
+        &:not(:last-child) {
+          margin-right:25px;
+          padding-right:25px;
+          position:relative;
+
+          &:after{
+            content: "";
+            height:10px;
+            width:1px;
+            right:0;
+            top:50%;
+            transform:translateY(-50%);
+            position: absolute;
+            background-color:@airoom_blue;
+          }
+        }
+      }
+    }
+
+    .social-share{
+      margin-top:50px;
+
+      a{
+        font-size:1.85em;
+
+        &:not(:last-child){
+          margin-right: 15px;
+        }
+
+        &[href*='facebook']{
+          color: @facebook;
+        }
+
+        &[href*='twitter']{
+          color: @twitter;
+        }
+
+        &[href*='linkedin']{
+          color: @linkedin;
+        }
+
+        &[href*='mailto']{
+          color: @email;
+        }
+      }
+    }
+
+    .single-author{
+      margin-top:35px;
+
+      .header{
+        border-bottom: solid thin @airoom_blue;
+        margin-bottom:25px;
+
+        a{
+          padding: 6px 20px;
+          display:inline-block;
+
+          &.active{
+            background-color: @airoom_blue;
+            color: @white;
+          }
+
+          &:hover{
+            text-decoration:none;
+          }
+        }
+      }
+    }
+
+    .back-to-blog{
+      margin: 75px 0 0;
+    }
+  }
+}

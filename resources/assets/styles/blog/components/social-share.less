@@ -1,0 +1,47 @@
+//Social Share functionality
+.airoom-social-sharing {
+  position: relative;
+
+  &.open {
+    .social-container {
+      display: block;
+    }
+  }
+
+  .social-container {
+    position:absolute;
+    left: -60px;
+    top: calc(-100% - 115px);
+    background-color: white;
+    border-radius: 3px;
+    box-shadow: 0 2px 8px rgba(black, 0.35);
+    z-index: 999;
+    padding: 5px 0;
+    display:none;
+
+    &:before {
+      content: '';
+      border-top: solid 8px white;
+      border-right: solid 8px transparent;
+      border-left: solid 8px transparent;
+      position:absolute;
+      top:100%;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    > a {
+      display:block;
+      padding: 3px 15px;
+      white-space: nowrap;
+
+      i {
+        margin-right: 10px;
+      }
+    }
+  }
+
+  .share-button {
+    cursor: pointer;
+  }
+}

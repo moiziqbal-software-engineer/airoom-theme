@@ -1,0 +1,130 @@
+@import "../../theme";
+
+.text-right {
+  text-align: right;
+}
+
+.postbox[id*=airoom] {
+  .inside {
+    padding-bottom: 0;
+    margin: 0 !important;
+  }
+}
+
+.airoom-metabox {
+  margin: 0 -12px;
+
+  #meta-nav {
+    background-color: @grey;
+    border-right: solid thin darken(@grey, 10%);
+    padding: 0;
+    box-sizing: border-box;
+
+    > ul {
+      margin: 0;
+
+      > li {
+        position: relative;
+        margin-bottom: 0;
+
+        a {
+          display: block;
+          color: darken(@grey, 45%);
+          font-size: 1.15em;
+          padding: 8px 0;
+          text-decoration: none;
+          text-align: center;
+          transition: all linear 0.3s;
+
+          &:hover, &.airoomactive {
+            &:before {
+
+              content: '';
+              position: absolute;
+              right: -1px;
+              top: 50%;
+              transform: translateY(-50%);
+              border-top: solid 8px transparent;
+              border-bottom: solid 8px transparent;
+              border-right: solid 8px @white;
+            }
+          }
+
+          &:focus {
+            box-shadow: none;
+          }
+        }
+
+        &:not(:last-child) {
+          border-bottom: solid thin darken(@grey, 10%);
+        }
+
+        &.airoomactive {
+          a {
+            &:before {
+              content: '';
+              position: absolute;
+              right: -1px;
+              top: 50%;
+              transform: translateY(-50%);
+              border-top: solid 8px transparent;
+              border-bottom: solid 8px transparent;
+              border-right: solid 8px @white;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .meta-content {
+    padding: 15px 30px;
+    box-sizing: border-box;
+
+    &.meta-content-side {
+      padding: 15px 0;
+
+      .menu_section {
+        > div {
+          padding: 10px 15px;
+        }
+      }
+    }
+
+    .menu_section {
+      display: none;
+
+      &.active {
+        display: block;
+      }
+
+      > div {
+        padding: 25px 15px;
+
+        &:not(:last-child) {
+          border-bottom: solid thin darken(@grey, 10%);
+        }
+
+        .title {
+          font-weight: bold;
+          font-size: 1.05em;
+          margin-bottom: 10px;
+        }
+
+        .description {
+          font-size: 0.9em;
+          color: lighten(@black, 40%);
+        }
+
+        .additional-description {
+          margin-top: 10px;
+          font-size: 0.9em;
+        }
+
+        #_banner_text_ifr {
+          max-height: 250px;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+@import "theme";
+.inspiration-wrapper {
+  padding-bottom: 200px;
+
+  @media @xl-or-smaller {
+    padding-bottom: 50px;
+  }
+}
+
+.inspiration {
+  position: relative;
+  min-height: 420px;
+}
+
+.inspiration__background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  width: 100%;
+  height: auto;
+
+  @media @sm-or-smaller {
+    width: auto;
+  }
+}
+
+.inspiration__title {
+  position: relative;
+  color: #fff;
+  font-weight: bold;
+  font-size: 20px;
+  line-height: 160%;
+  padding: 40px 0 10px 60px;
+
+  @media @lg-or-smaller {
+    font-size: 14px;
+  }
+
+  //@media @md-or-smaller {
+  //  padding-top: 25px;
+  //}
+
+  @media @sm-or-smaller {
+    padding-left: 0;
+    text-align: center;
+  }
+}
+
+.inspiration__description {
+  position: relative;
+  color: #fff;
+  font-weight: 300;
+  font-size: 36px;
+  line-height: 45px;
+  width: 50%;
+  padding: 0 0 0 60px;
+
+  @media @lg-or-smaller {
+    font-size: 22px;
+  }
+
+  @media @sm-or-smaller {
+    width: 100%;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 40px;
+    line-height: normal;
+    text-align: center;
+  }
+}
+
+.inspiration__cta {
+  position: absolute;
+  bottom: 18%;
+  left: 60px;
+
+  @media @lg-only {
+    bottom: 35%;
+  }
+
+  @media @md-only {
+    bottom: 38%;
+  }
+
+  @media @sm-or-smaller {
+    position: initial;
+    top: auto;
+    left: auto;
+    margin-top: 30%;
+    text-align: center;
+  }
+}
+
+.inspiration__books {
+  position: absolute;
+  right: 0;
+  top: -45px;
+  width: 40%;
+  height: auto;
+
+  @media @sm-or-smaller {
+    display: none;
+  }
+}

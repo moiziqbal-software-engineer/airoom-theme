@@ -1,0 +1,44 @@
+@import "../../../theme";
+
+input.color-picker{
+  border:none;
+  border-left:20px solid transparent;
+
+  &[readonly]{
+    background-color:#fff;
+    max-width:150px;
+  }
+}
+
+.colpickRmx_hex_field{
+  input{
+    max-width: auto !important;
+    float: none !important;
+    width: 75px !important;
+  }
+}
+.color-picker-reset{
+  display: inline-block;
+  margin-left: 5px;
+  box-sizing: border-box;
+  font-size: 0.85em;
+  background-color: darken(@grey, 35%);
+  color: #fff;
+  cursor: pointer;
+  text-align: center;
+  padding: 4px 10px;
+  line-height:1.8;
+  transition:all 0.3s linear;
+
+  &:hover{
+    background-color:darken(#666, 10%);
+  }
+}
+
+.color-hold{
+  input[type=text]{
+    padding:6px 10px;
+    border-top-left-radius:3px;
+    border-bottom-left-radius:3px;
+  }
+}

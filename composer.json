@@ -1,0 +1,21 @@
+{
+  "name": "cognistx/airoom",
+  "description": "The main theme for Airoom",
+  "autoload": {
+    "files": [
+      "app/Helpers/functions.php"
+    ],
+    "psr-4": {
+      "Airoom\\": "app/"
+    }
+  },
+  "require": {
+    "vlucas/phpdotenv": "^5.5",
+    "illuminate/database": "^10.13",
+    "illuminate/http": "^10.13"
+  },
+  "require-dev": {
+    "robmorgan/phinx": "^0.16.0",
+    "symfony/yaml": "^7.0"
+  }
+}

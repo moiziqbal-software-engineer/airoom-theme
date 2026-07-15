@@ -1,0 +1,283 @@
+@import "theme";
+
+.pms {
+  position: relative;
+  margin-top: 100px;
+
+  @media @lg-or-bigger {
+    margin-top: 150px;
+  }
+}
+
+.pms__dots {
+  z-index: 1;
+  position: absolute;
+  top: -15px;
+  left: 20px;
+
+  @media @md-or-smaller {
+    display: none;
+  }
+}
+
+.pms__stripes-big {
+  position: absolute;
+  top: 230px;
+  right: 0;
+
+  @media @md-or-smaller {
+    display: none;
+  }
+}
+
+.pms__stripes {
+  position: absolute;
+  top: 70%;
+  left: 0;
+
+  @media @md-or-smaller {
+    display: none;
+  }
+}
+
+.home .pms__heading {
+  background: @info-color;
+  text-align: center;
+  padding: 80px 0;
+
+  @media @lg-or-bigger {
+    margin-top: 0;
+    padding: 80px 0 140px 0;
+    background-color: black;
+    // background-image: url("../images/start-logo.svg");
+    // background-repeat: no-repeat;
+    // background-position: center;
+  }
+}
+.pms__heading--sub {
+  color: @primary-color;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+h1.pms__heading--main {
+  padding: 0 5%;
+  color: @white !important;
+
+  @media @lg-only {
+    padding: 0 15%;
+  }
+}
+
+.pms__content-wrapper {
+  @media @lg-or-bigger {
+    margin-top: -80px;
+  }
+}
+
+.pms__content-image {
+  // margin-top: -60px;
+  width: 100%;
+  height: 100%;
+}
+
+.pms__carousel {
+  margin-top: 20px;
+  height: 100% !important;
+  margin-bottom: 30px;
+
+  .slider-control-centerright,
+  .slider-control-centerleft {
+    display: none;
+  }
+
+  .slider-control-bottomcenter {
+    bottom: -50px !important;
+  }
+}
+
+.pms__content-mobile-image {
+  margin-top: -20px;
+  text-align: center;
+}
+
+// Info tab mobile
+.pms__info-tab-mobile {
+  padding: 10px;
+  text-align: center;
+}
+.pms__info-tab-mobile--step {
+  font-size: 18px;
+  line-height: 22px;
+  color: #A3ACC1;
+}
+.pms__info-tab-mobile--title {
+  margin-top: 10px;
+  font-size: 24px;
+  line-height: 30px;
+  letter-spacing: -0.5px;
+  color: #151A44;
+}
+.pms__info-tab-mobile--description {
+  margin-top: 30px;
+  font-size: 15px;
+  line-height: 160%;
+  color: #151A44;
+  opacity: 0.6;
+}
+.pms__info-tab-mobile--cta {
+  margin-top: 40px;
+}
+
+// Info tab
+.pms__info-tab {
+  margin-top: -1px;
+  padding: 12px 22px 17px 22px;
+  background: #F7F7F8;
+  border: 1px solid #EBEBED;
+
+  .pms__info-tab--description--wrapper {
+    height: 0;
+    opacity: 0;
+    display: flex;
+    flex-direction: column;
+    margin-top: 25px;
+  }
+
+  &.active {
+    margin-top: 0;
+    background: linear-gradient(180deg, #EBEBED 0%, #FFFFFF 100%);
+    animation: gradient 2s ease;
+
+    .pms__info-tab--description--wrapper {
+      height: auto;
+      opacity: 1;
+      -webkit-animation: fadeInFromNone 1s ease-out;
+      -moz-animation: fadeInFromNone 1s ease-out;
+      -o-animation: fadeInFromNone 1s ease-out;
+      animation: fadeInFromNone 1s ease-out;
+    }
+  }
+
+  &:hover {
+    cursor: pointer;
+  }
+}
+.pms__info-tab--step {
+  font-size: 18px;
+  color: #A3ACC1;
+  line-height: 22px;
+}
+.pms__info-tab--title {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 30px;
+  letter-spacing: -0.5px;
+  color: #151A44;
+}
+.pms__info-tab--description {
+  font-size: 15px;
+  line-height: 160%;
+  color: #151A44;
+  opacity: 0.8;
+}
+.pms__info-tab--link {
+  margin-top: 45px;
+  align-self: flex-end;
+  font-weight: bold;
+  font-size: 15px;
+  line-height: 19px;
+  color: #E0545B;
+
+  img {
+    margin-left: 10px;
+  }
+}
+.chevron {
+ transition: transform 200ms ease-in-out;
+
+  &.down {
+    transform: rotate(90deg);
+  }
+}
+
+
+@-webkit-keyframes fadeInFromNone {
+  0% {
+    display: none;
+    opacity: 0;
+  }
+
+  1% {
+    display: block;
+    opacity: 0;
+  }
+
+  100% {
+    display: block;
+    opacity: 1;
+  }
+}
+
+@-moz-keyframes fadeInFromNone {
+  0% {
+    display: none;
+    opacity: 0;
+  }
+
+  1% {
+    display: block;
+    opacity: 0;
+  }
+
+  100% {
+    display: block;
+    opacity: 1;
+  }
+}
+
+@-o-keyframes fadeInFromNone {
+  0% {
+    display: none;
+    opacity: 0;
+  }
+
+  1% {
+    display: block;
+    opacity: 0;
+  }
+
+  100% {
+    display: block;
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInFromNone {
+  0% {
+    display: none;
+    opacity: 0;
+  }
+
+  1% {
+    display: block;
+    opacity: 0;
+  }
+
+  100% {
+    display: block;
+    opacity: 1;
+  }
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}

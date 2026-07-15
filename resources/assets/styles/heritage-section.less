@@ -1,0 +1,40 @@
+@import "theme";
+
+.heritage {
+  // padding-bottom: 60px;
+  margin-top: 40px;
+  @media @lg-or-bigger {
+    background: #ebebeb;
+    margin-top: 60px;
+  }
+
+  .heritage__cta {
+    text-align: center;
+    margin-top: 60px;
+    margin: auto;
+
+    @media @lg-or-bigger {
+      margin-top: 5px;
+    }
+  }
+}
+
+.heritage-card {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: 50px 50px 20px;
+
+  .heritage-card__text {
+    padding: 0 15px;
+    color: @text-dark-gray;
+  }
+
+  &.central {
+    padding: 50px 50px 20px;
+
+    .heritage-card__text {
+      margin-top: 20px;
+    }
+  }
+}

@@ -1,0 +1,477 @@
+@import 'theme';
+
+html, body {
+  scroll-behavior: smooth
+}
+
+body {
+  overflow-x: hidden;
+}
+
+main {
+  overflow: hidden !important;
+  position: relative;
+
+  .scroll-to-top{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background-color: #1B1B1B;
+    border: none;
+    //border-radius: 50%;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    line-height: 48px;
+    width: 48px;
+
+    a{
+      width: 100%;
+      display: inline-block;
+      vertical-align: middle;
+
+      img{
+        margin: auto;
+        display: block;
+        transform: rotate(180deg);
+      }
+    }
+  }
+}
+
+.airoom-header {
+  position: fixed;
+  width: 100%;
+
+  @media @md-or-smaller {
+    background: @white !important;
+  }
+}
+
+.ant-menu-sub {
+  background-color: #fff !important;
+}
+.navSubItem {
+  &:hover {
+    cursor: pointer;
+    background-color: #b02023 !important;
+  }
+}
+.navSubItem-link {
+  &:hover {
+    color: white !important;
+  }
+}
+// Mobile menu
+.ant-drawer {
+  @media @sm-or-smaller {
+    margin-top: 74px;
+  }
+
+  @media @md-only {
+    margin-top: 72px;
+  }
+
+  .stripes__background {
+    position: absolute;
+    height: 400px;
+    left: -30%;
+    top: 12%;
+  }
+
+  .ant-drawer-content-wrapper {
+    box-shadow: none !important;
+
+    @media @xs-only {
+      width: 100% !important;
+    }
+
+    @media @sm-only {
+      width: 70% !important;
+    }
+
+    @media @md-only {
+      width: 50% !important;
+    }
+  }
+
+  @media @lg-or-bigger {
+    display: none;
+  }
+
+  .mobile-nav__item {
+    margin-left: 80px;
+    font-size: 24px;
+    font-weight: 600;
+    color: @info-color;
+    padding-bottom: 30px;
+
+    &:first-of-type {
+      padding-top: 90px;
+    }
+
+    &:hover {
+      cursor: pointer;
+      color: @primary-color;
+    }
+
+    a {
+      color: inherit !important;
+    }
+
+    a.active {
+      color: @primary-color !important;
+    }
+  }
+}
+
+.home .vertical-lines {
+  display: flex;
+  // height: 7500px;
+  position: absolute;
+  max-width: 1440px;
+  width: 100%;
+
+  .vertical-line {
+    border-right: 1px solid rgba(235, 235, 237, 0.6);
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 20%;
+
+    &.one,
+    &.six {
+      flex-basis: 3%;
+    }
+
+    &.six {
+      border: none;
+    }
+  }
+
+  @media @md-or-smaller {
+    display: none;
+  }
+}
+
+.ant-layout {
+  max-width: 1440px;
+  margin: 0 auto;
+  background: @white;
+  // box-shadow: 0px 0px 12px -2px rgba(87,85,87,1);
+  box-shadow: 0px 4px 156px rgba(8, 55, 70, 0.25);
+  &.full-size {
+    max-width: 100vw;
+  }
+}
+.ant-layout-content {
+  @media @md-or-smaller {
+    margin-top: 65px;
+  }
+  @media @lg-or-bigger {
+    //margin-top: -64px;
+  }
+}
+
+
+//Override the hover and focus on the secondary button
+button.ant-btn.ant-btn-secondary {
+  border-color: #b02023 !important;
+  color: #b02023 !important;
+
+  &:hover,
+  &:focus {
+    color: #fff !important;
+    background: lighten(#151a44, 10%) !important;
+    border: none !important;
+  }
+}
+.ant-input {
+  border-radius: 0 !important;
+}
+
+h1.ant-typography {
+  font-weight: 300 !important;
+  letter-spacing: -1px !important;
+  line-height: 45px;
+  color: @black !important;
+}
+h2.ant-typography {
+  margin-bottom: 0.5em !important;
+  color: rgba(0, 0, 0, 0.85);
+  font-weight: 300 !important;
+  font-size: 36px !important;
+  line-height: 45px !important;
+}
+h3.ant-typography {
+  font-weight: 700 !important;
+  line-height: 22px !important;
+  color: @text-gray !important;
+}
+h4.ant-typography {
+  font-weight: 700 !important;
+  line-height: 19px !important;
+  color: @text-gray !important;
+}
+
+.airoom-header {
+  background: transparent;
+  display: flex;
+  align-items: center;
+  padding: 0;
+  z-index: 10;
+  max-width: 1440px;
+  &.full-size {
+    max-width: 100vw;
+  }
+
+  a.active {
+    color: @white !important;
+  }
+
+  .phone-icon {
+    margin-top: 5px;
+    height: 41px;
+    width: 41px;
+    background-image: url("../images/phone-mobile.svg");
+  }
+
+  .airoom-header__desktop-menu {
+    text-align: center;
+
+    @media @lg-only {
+
+    }
+  }
+
+  .airoom-header__row {
+    width: 100%;
+    display: flex;
+    align-items: center;
+
+    @media @lg-or-bigger {
+      margin-top:20px;
+    }
+  }
+
+  .airoom-header__logo {
+    margin-bottom: 0;
+    width: 150px;
+    height: 50px;
+    @media @lg-or-smaller {
+      width: 120px;
+      height: 38px;
+    }
+    @media @md-or-smaller {
+      width: 120px;
+    }
+    &.mbsp {
+      width: 200px !important;
+      @media @lg-or-smaller {
+        width: 120px !important;
+      }
+      @media @md-or-smaller {
+        width: 180px !important;
+      }
+    }
+  }
+
+  .ant-menu {
+    background: transparent !important;
+    // color: @white;
+    font-weight: 600;
+    line-height: 22px;
+
+    .ant-menu-item {
+      &.active,
+      &:hover {
+        background: transparent !important;
+      }
+      @media @lg-only {
+        padding: 0 10px;
+      }
+    }
+  }
+
+  .header__contact {
+    a {
+      position: relative;
+      color: @white !important;
+      font-style: normal;
+      font-weight: bold;
+      font-size: 17px;
+      line-height: 21px;
+    }
+
+    .header__contact--line {
+      z-index: -1;
+      position: absolute;
+      bottom: 2px;
+      left: 0;
+      width: 100%;
+      border-bottom: 3px solid @primary-color;
+      top: 17px;
+    }
+
+    text-align: center;
+    @media @xl-or-bigger {
+      text-align: right;
+      margin-right: 20px;
+    }
+  }
+
+  @media @md-or-smaller {
+    min-height: 75px;
+  }
+
+  transition: all 0.5s ease-in-out;
+
+  &.scrolled {
+    background: @white !important;
+    box-shadow: 0px 0px 5px 2px rgba(189, 189, 189, 1);
+
+    .airoom-header__logo {
+      @media @lg-or-bigger {
+        width: 120px;
+        height: auto;
+        padding-top: 0;
+      }
+    }
+
+    .ant-menu-submenu-title span {
+      color: #000000 !important;
+    }
+    .ant-menu-item {
+      &.active,
+      &:hover {
+        background: @white !important;
+      }
+    }
+    .ant-menu-item a {
+      color: #000000 !important;
+
+      &.active,
+      &:hover {
+        color: @primary-color !important;
+      }
+    }
+    .header__contact {
+      a {
+        color: #000000 !important;
+      }
+    }
+  }
+}
+
+.noselect {
+  -webkit-touch-callout: none; /* iOS Safari */
+  -webkit-user-select: none; /* Safari */
+  -khtml-user-select: none; /* Konqueror HTML */
+  -moz-user-select: none; /* Old versions of Firefox */
+  -ms-user-select: none; /* Internet Explorer/Edge */
+  user-select: none; /* Non-prefixed version, currently
+                                  supported by Chrome, Edge, Opera and Firefox */
+}
+.map-directions {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 80px;
+}
+.directions-wrapper {
+  width: 90%;
+  height: 500px;
+  @media @md-or-smaller {
+    width: 100%;
+  }
+}
+.ant-select-selector {
+  height: 54px !important;
+  padding: 8px 11px !important;
+}
+
+.slider:focus {
+  outline: none !important;
+}
+.cta-secondary {
+  position: absolute;
+  bottom: 45%;
+  left: 40%;
+  z-index: 3;
+  // height: 60px;
+  width: 240px;
+  box-shadow: '0px 10px 35px 2px rgba(0,0,0,1)';
+  @media @md-or-smaller {
+    left: 35vw;
+  }
+  @media @xs-only {
+    left: 25vw;
+  }
+}
+.mb-available-for-sale {
+  width: 100%;
+  text-align: center;
+  margin: 30px;
+  font-weight: 300 !important;
+  font-size: 36px !important;
+  line-height: 45px !important;
+}
+.service-title-custom {
+  margin-top: 60px;
+  text-align: center;
+}
+.careers-carousel {
+  display: block !important;
+  max-height: 790px !important;
+}
+
+section.section {
+  padding: 0 20px;
+
+  @media @lg-or-bigger {
+    padding: 0 80px;
+  }
+}
+
+.walk-in-header-wrapper{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+
+  @media @md-or-smaller {
+    justify-content: start;
+  }
+  @media @sm-or-smaller {
+    justify-content: center;
+  }
+}
+
+.walk-in-header-logo{
+  position: absolute;
+  z-index: 99;
+  width: 300px;
+  top: 50px;
+
+  @media @md-only {
+    width: 200px;
+    margin-left: 60px;
+    top: 10%;
+  }
+  @media @sm-or-smaller {
+    width: 150px;
+    top: 10px;
+  }
+}
+
+.nacked-layout-content {
+  margin-top: 0px !important;
+}
+
+
+.elementor-error .elementor-field {
+  background: none !important;
+  border-width: 1px !important;
+  border-color: red !important;
+}
+
+.opacity8{
+  opacity:.8;
+}

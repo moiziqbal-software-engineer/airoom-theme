@@ -1,0 +1,84 @@
+@import "../../../theme";
+
+//@fa-var-image: "\f03e";
+@font-awesome: 'Font Awesome 6 Free';
+
+.image-upload {
+  .image-previewer {
+    width: 75%;
+    height: 250px;
+    border: dotted darken(@grey, 10%);
+    margin-bottom: 20px;
+    position: relative;
+
+    div {
+      background-size: contain;
+      background-position: center center;
+      background-repeat: no-repeat;
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      width: calc(100% - 30px);
+      height: calc(100% - 30px);
+    }
+
+    &.no-image {
+      &:after {
+        content: @fa-var-image;
+        font-family: @font-awesome;
+        font-weight: 400;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        font-size: 5em;
+        color: darken(@grey, 10%);
+        transform: translate(-50%, -50%);
+      }
+    }
+  }
+
+  .btn.upload {
+    margin-right: 8px;
+  }
+}
+
+.airoom-gallery-images {
+  .airoom-image-hold {
+    min-height: 150px;
+    width: 100%;
+    background-color: #f4f4f4;
+    padding: 10px;
+    box-sizing: border-box;
+    margin: 10px 0 25px;
+    box-shadow: inset 0 0 3px rgba(0, 0, 0, 0.35);
+
+    .galleryIndImage {
+      width: 75px;
+      height: 75px;
+      box-sizing: border-box;
+      padding: 3px;
+      border: #ccc solid thin;
+      box-shadow: 0 0 2px rgba(0, 0, 0, 0.15);
+      border-radius: 4px;
+      display: inline-block;
+      margin: 0 8px 8px 0;
+      position: relative;
+
+      img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      i {
+        position: absolute;
+        top: -5px;
+        right: -5px;
+        color: #ff0000;
+        cursor: pointer;
+        background-color: #f4f4f4;
+        border-radius: 50%;
+      }
+    }
+  }
+}

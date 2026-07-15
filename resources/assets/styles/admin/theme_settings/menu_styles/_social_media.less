@@ -1,0 +1,95 @@
+@import "../../../theme";
+
+.social-media-hold{
+  > div{
+    &:first-child{
+      margin-bottom:25px;
+      padding-bottom:25px;
+      border-bottom:solid thin darken(@grey, 10%);
+    }
+
+    .switchtoggle{
+      margin-bottom:35px;
+    }
+
+    .social-icons{
+      display:none;
+      font-size:1.5em;
+
+      .row {
+        > div {
+          margin-bottom: 15px;
+
+          a {
+            color: @black;
+            padding: 10px;
+            border: solid thin transparent;
+            background-color: transparent;
+            transition: all linear 0.2s;
+            display: inline-block;
+            border-radius: .25rem;
+
+            &:hover, &.chosen {
+              border-color: @blue;
+              background-color: lighten(@blue, 50%);
+            }
+
+            &:focus {
+              outline: none;
+              box-shadow: none;
+            }
+          }
+        }
+      }
+
+      &.active{
+        display: flex;
+      }
+    }
+
+    .social-choices-wrap{
+      margin-top:25px;
+
+      .title{
+        margin-bottom:20px !important;
+        padding-bottom:10px !important;
+        border-bottom:solid thin darken(@grey, 10%);
+      }
+
+      .social-choices{
+        > div.row{
+          margin-bottom:10px;
+
+          > div:first-child {
+            padding-top:15px;
+
+            .sort {
+              font-size: 1.5em;
+              cursor: pointer;
+            }
+
+            .media-icon {
+              font-size: 1.5em;
+              margin-left: 15px;
+            }
+          }
+
+          &:not(:last-child){
+            margin-bottom:15px;
+          }
+
+          label{
+            text-transform: capitalize;
+          }
+        }
+        .sortable-ghost{
+          background-color:lighten(@blue, 50%);
+
+          > div{
+            opacity:0;
+          }
+        }
+      }
+    }
+  }
+}

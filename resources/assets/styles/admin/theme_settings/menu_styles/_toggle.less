@@ -1,0 +1,54 @@
+@import "../../../theme";
+
+.toggle-hold{
+  .toggle-title{
+    font-weight:bold;
+    font-size:1.15em;
+    padding:15px;
+    cursor:pointer;
+    background-color: darken(@grey, 10%);
+    position:relative;
+    transition:all linear 0.2s;
+
+    &:after{
+      content: "+";
+      position:absolute;
+      right:15px;
+      top:50%;
+      transform:translateY(-50%);
+    }
+
+    &.open{
+      box-shadow: 0 2px 5px rgba(@black, 0.35);
+
+      &:after{
+        content: '-';
+      }
+    }
+  }
+
+  .toggle-content{
+    padding:25px;
+    display:none;
+    background-color:darken(@grey, 2%);
+
+    > div {
+      padding: 25px 15px;
+
+      &:not(:last-child) {
+        border-bottom: solid thin darken(@grey, 10%);
+      }
+
+      .title{
+        font-weight:bold;
+        font-size:1.05em;
+        margin-bottom:10px;
+      }
+
+      .description{
+        font-size:0.9em;
+        color:lighten(@black, 40%);
+      }
+    }
+  }
+}

@@ -1,0 +1,128 @@
+@import "theme";
+
+.featured {
+  margin-top: 40px;
+  z-index: 1;
+  position: relative;
+}
+
+.featured__description-wrapper {
+  color: @white;
+  background: rgb(0,0,0);
+  background: linear-gradient(90deg, rgba(0,0,0,0.88) 0%, rgba(0,0,0,1) 87%, rgba(0,0,0,1) 100%);
+  padding-top: 40px;
+  padding-bottom: 50px;
+  position: relative;
+
+  .marble-texture {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  h1, h2, h3 {
+    color: @white !important;
+  }
+
+  h3 {
+    text-align: center;
+  }
+
+  @media @lg-or-bigger {
+    padding-bottom: 100px;
+  }
+
+  &.nav-only {
+    padding: 0 !important;
+    padding-top: 10px !important;
+  }
+}
+
+.featured__description--header {
+  padding-bottom: 5px;
+
+  h3 {
+    color: @primary-color !important;
+  }
+
+  @media @xs-only {
+    padding: 5px 15px 15px;
+
+    h1 {
+      padding: 0 35px;
+    }
+  }
+
+  @media @sm-only {
+    padding: 5px 35px 15px;
+  }
+
+  @media @md-only {
+    padding: 5px 70px 15px;
+  }
+
+  @media @md-or-smaller {
+    text-align: center;
+  }
+}
+
+.featured__menu {
+  text-align: center;
+  z-index: 10;
+  position: relative;
+}
+
+.featured__description--header-cta {
+  text-align: center;
+  margin-top: 20px;
+
+  @media @lg-or-bigger {
+    margin-top: 0;
+    text-align: right;
+  }
+}
+
+.featured__description {
+  font-size: 18px;
+  line-height: 160%;
+  margin-top: 20px;
+  @media @lg-or-bigger {
+    padding-right: 80px;
+  }
+
+  &.featured__home {
+    padding-right: 0 !important;
+    max-width: 80%;
+    text-align: center;
+    margin: auto;
+    padding-bottom: 30px;
+    @media @xl-or-bigger {
+      max-width: 50%;
+    }
+  }
+}
+
+.featured__featured-h3 {
+  padding-top: 20px;
+  border-top: 1px solid #3e3e3e;
+}
+
+.featured__background-dots {
+  position: absolute;
+  left: 0;
+  bottom: -8%;
+
+  @media @md-or-smaller {
+    display: none;
+  }
+}
+.separator {
+  height: 320px;
+  width: 2px;
+  background-color: @primary-color;
+  @media @md-or-smaller {
+    display: none;
+  }
+}

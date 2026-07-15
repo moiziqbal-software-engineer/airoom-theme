@@ -1,0 +1,35 @@
+
+@import "theme";
+
+.img-wrapper {
+    display: flex;
+    flex-direction: column;
+    @media @md-or-bigger {
+       flex-direction: row;
+       max-width: 90%;
+       margin: auto;
+    }
+}
+.showroom-image {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.featured-section__link {
+    overflow: hidden;
+
+    /*:hover {
+        transform: scale(1.1);
+        transition: all 2s ease-in-out !important;
+    }*/
+}
+
+.showroom-lp{
+    margin-top: 200px;
+    margin-bottom: 80px;
+    @media @md-or-smaller {
+        margin-top: 180px;
+    }
+    @media @sm-or-smaller {
+        margin-top: 0px;
+    }
+}

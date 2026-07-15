@@ -1,0 +1,45 @@
+@import "theme";
+
+body.search{
+  main {
+    padding-top: 100px;
+
+    .inner-content-wrapper{
+
+      padding: 40px;
+
+    .results {
+
+      > div {
+        &:not(:last-child) {
+          .results-wrapper {
+            padding-bottom: 30px;
+            margin-bottom: 30px;
+            border-bottom: solid thin @airoom_grey;
+          }
+        }
+      }
+    }
+
+  }
+
+    nav.pagination{
+      margin-top: 25px;
+      padding-top: 25px;
+      border-top: solid thin @airoom_grey;
+
+      h2{
+        display:none;
+      }
+
+      .nav-links{
+        .prev{
+          margin-right: 20px;
+        }
+        .next{
+          margin-left: 20px;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,482 @@
+[
+  {
+    "lat": 42.121782,
+    "long" : -87.75594,
+    "imgURL" : "Glencoe_Addition.jpg",
+    "msg" : "Glencoe Addition"
+  },
+  {
+    "lat": 41.848319,
+    "long" : -88.125775,
+    "imgURL" : "Wheaton_Exterior.jpg",
+    "msg" : "Wheaton Exterior"
+  },
+  {
+    "lat": 42.0955632,
+    "long" : -87.7374631,
+    "imgURL" : "Winnetka_Addition.jpg",
+    "msg" : "Winnetka Addition"
+  },
+  {
+    "lat": 42.0962259,
+    "long" : -87.7358109,
+    "imgURL" : "Winnetka_Kitchen.jpg",
+    "msg" : "Winnetka Kitchen"
+  },
+  {
+    "lat": 41.9997071,
+    "long" : -87.7286798,
+    "imgURL" : "Lincolnwood_Addition.jpg",
+    "msg" : "Lincolnwood Addition"
+  },
+  {
+    "lat": 42.2204779,
+    "long" : -87.9649016,
+    "imgURL" : "Vernon_Hills_Exterior.jpg",
+    "msg" : "Vernon Hills Exterior"
+  },
+  {
+    "lat": 42.2189099,
+    "long" : -87.8566654,
+    "imgURL" : "Lake_Forest_Sunroom_Addition.jpg",
+    "msg" : "Lake Forest Sunroom Addition"
+  },
+  {
+    "lat": 42.0979121,
+    "long" : -87.9968635,
+    "imgURL" : "Arlington_Heights_Addition.jpg",
+    "msg" : "Arlington Heights Addition"
+  },
+  {
+    "lat": 42.1756321,
+    "long" : -87.8284079,
+    "imgURL" : "Highland_Park_Kitchen.jpg",
+    "msg" : "Highland Park Kitchen"
+  },
+  {
+    "lat": 42.0582446,
+    "long" : -87.7155056,
+    "imgURL" : "Evanston_Historic_Addition.jpg",
+    "msg" : "Evanston Historic Addition"
+  },
+  {
+    "lat": 42.208389,
+    "long" : -87.9998498,
+    "imgURL" : "Long_Grove_Addition.jpg",
+    "msg" : "Long Grove Addition"
+  },
+  {
+    "lat": 42.0057543,
+    "long" : -87.7573596,
+    "imgURL" : "Skokie_Addition.jpg",
+    "msg" : "Skokie Addition"
+  },
+  {
+    "lat": 42.1145918,
+    "long" : -87.73788,
+    "imgURL" : "Winnetka_Addition1.jpg",
+    "msg" : "Winnetka Addition"
+  },
+  {
+    "lat": 41.9935544,
+    "long" : -87.7368543,
+    "imgURL" : "Chicago_Addition.jpg",
+    "msg" : "Chicago Addition"
+  },
+  {
+    "lat": 42.2443294,
+    "long" : -87.868941,
+    "imgURL" : "Lake_Forest_Additon.jpg",
+    "msg" : "Lake Forest Additon"
+  },
+  {
+    "lat": 41.934698,
+    "long" : -87.641543,
+    "imgURL" : "Chicago_Bathroom.jpg",
+    "msg" : "Chicago Bathroom"
+  },
+  {
+    "lat": 41.970932,
+    "long" : -87.697418,
+    "imgURL" : "Chicago_Kitchen.jpg",
+    "msg" : "Chicago Kitchen"
+  },
+  {
+    "lat": 41.537241,
+    "long" : -87.676038,
+    "imgURL" : "Floosmoor_Bathroom.jpg",
+    "msg" : "Floosmoor Bathroom"
+  },
+  {
+    "lat": 42.101033,
+    "long" : -87.837733,
+    "imgURL" : "Glenview_Bathroom.jpg",
+    "msg" : "Glenview Bathroom"
+  },
+  {
+    "lat": 41.839584,
+    "long" : -87.869888,
+    "imgURL" : "LaGrange_Addition.jpg",
+    "msg" : "LaGrange Addition"
+  },
+  {
+    "lat": 42.131731,
+    "long" : -87.84514,
+    "imgURL" : "Northbrook_Bathroom.jpg",
+    "msg" : "Northbrook Bathroom"
+  },
+  {
+    "lat": 41.898557,
+    "long" : -87.783708,
+    "imgURL" : "Oak_Park_Addition.jpg",
+    "msg" : "Oak Park Addition"
+  },
+  {
+    "lat": 42.000720,
+    "long" : -87.834033,
+    "imgURL" : "Park_Ridge_Bathroom.jpg",
+    "msg" : "Park Ridge Bathroom"
+  },
+  {
+    "lat": 42.119518,
+    "long" : -87.759932,
+    "imgURL" : "Winnetka_Addition_4.jpg",
+    "msg" : "Winnetka Addition"
+  },
+  {
+    "lat": 42.099901,
+    "long" : -87.740289,
+    "imgURL" : "Winnetka_Bathroom.jpg",
+    "msg" : "Winnetka Bathroom"
+  },
+  {
+    "lat": 42.096783,
+    "long" : -87.722786,
+    "imgURL" : "Winnetka Bathroom 2.jpg",
+    "msg" : "Winnetka Bathroom"
+  },
+  {
+    "lat": 42.119484,
+    "long" : -87.757833,
+    "imgURL" : "Winnetka Bathroom 3.jpg",
+    "msg" : "Winnetka Bathroom"
+  },
+  {
+    "lat": 42.124935,
+    "long" : -87.966956,
+    "imgURL" : "Arlington Heights Bathroom 1.jpg",
+    "msg" : "Arlington Heights Bathroom"
+  },
+  {
+    "lat": 42.097914,
+    "long" : -87.996408,
+    "imgURL" : "Arlington Heights Bathroom.jpg",
+    "msg" : "Arlington Heights Bathroom"
+  },
+  {
+    "lat": 41.950908,
+    "long" : -87.657281,
+    "imgURL" : "Chicago Bathroom 2.jpg",
+    "msg" : "Chicago Bathroom"
+  },
+  {
+    "lat": 41.908037,
+    "long" : -87.673335,
+    "imgURL" : "Chicago Bathroom 3.jpg",
+    "msg" : "Chicago Bathroom"
+  },
+  {
+    "lat": 41.890979,
+    "long" : -87.743832,
+    "imgURL" : "Chicago Bathroom 4.jpg",
+    "msg" : "Chicago Bathroom"
+  },
+  {
+    "lat": 41.952440,
+    "long" : -87.739576,
+    "imgURL" : "Chicago Bathroom 5.jpg",
+    "msg" : "Chicago Bathroom"
+  },
+  {
+    "lat": 41.898564,
+    "long" : -87.626092,
+    "imgURL" : "Chicago Bathroom 6.jpg",
+    "msg" : "Chicago Bathroom"
+  },
+  {
+    "lat": 41.897043,
+    "long" : -87.622506,
+    "imgURL" : "Chicago Bathroom 7.jpg",
+    "msg" : "Chicago Bathroom"
+  },
+  {
+    "lat": 41.899479,
+    "long" : -87.623847,
+    "imgURL" : "Chicago Bathroom 8.jpg",
+    "msg" : "Chicago Bathroom"
+  },
+  {
+    "lat": 41.950260,
+    "long" : -87.719229,
+    "imgURL" : "Chicago Bathroom 9.jpg",
+    "msg" : "Chicago Bathroom"
+  },
+  {
+    "lat": 41.882858,
+    "long" : -87.652894,
+    "imgURL" : "Chicago Bathroom 10.jpg",
+    "msg" : "Chicago Bathroom"
+  },
+  {
+    "lat": 42.002078,
+    "long" : -87.667801,
+    "imgURL" : "Chicago Bathroom 11.jpg",
+    "msg" : "Chicago Bathroom"
+  },
+  {
+    "lat": 42.154727,
+    "long" : -88.065617,
+    "imgURL" : "Deer Park Bathroom.jpg",
+    "msg" : "Deer Park Bathroom"
+  },
+  {
+    "lat": 42.173323,
+    "long" : -87.833151,
+    "imgURL" : "Deerfield Bathroom.jpg",
+    "msg" : "Deerfield Bathroom"
+  },
+  {
+    "lat": 42.169912,
+    "long" : -87.831515,
+    "imgURL" : "Deerfield Bathroom 1.jpg",
+    "msg" : "Deerfield Bathroom"
+  },
+  {
+    "lat": 42.156721,
+    "long" : -87.858194,
+    "imgURL" : "Deerfield Kitchen.jpg",
+    "msg" : "Deerfield Kitchen"
+  },
+  {
+    "lat": 41.820701,
+    "long" : -88.014952,
+    "imgURL" : "Downers Grove Bathroom.jpg",
+    "msg" : "Downers Grove Bathroom"
+  },
+  {
+    "lat": 41.775799,
+    "long" : -88.031575,
+    "imgURL" : "Downers Grove Exterior.jpg",
+    "msg" : "Downers Grove Exterior"
+  },
+  {
+    "lat": 42.001040,
+    "long" : -88.040585,
+    "imgURL" : "Elk Grove Village Bathroom.jpg",
+    "msg" : "Elk Grove Village Bathroom"
+  },
+  {
+    "lat": 42.063078,
+    "long" : -87.680505,
+    "imgURL" : "Evanston Exterior.jpg",
+    "msg" : "Evanston Exterior"
+  },
+  {
+    "lat": 41.538341,
+    "long" : -87.675995,
+    "imgURL" : "Flossmoor Interior.jpg",
+    "msg" : "Flossmoor Interior"
+  },
+  {
+    "lat": 42.122403,
+    "long" : -87.755599,
+    "imgURL" : "Glencoe Bathroom.jpg",
+    "msg" : "Glencoe Bathroom"
+  },
+  {
+    "lat": 42.137121,
+    "long" : -87.773606,
+    "imgURL" : "Glencoe Kitchen.jpg",
+    "msg" : "Glencoe Kitchen"
+  },
+  {
+    "lat": 42.096947,
+    "long" : -87.841817,
+    "imgURL" : "Glenview Bathroom.jpg",
+    "msg" : "Glenview Bathroom"
+  },
+  {
+    "lat": 42.175606,
+    "long" : -87.827335,
+    "imgURL" : "Green Oaks Bathroom 1.jpg",
+    "msg" : "Green Oaks Bathroom"
+  },
+  {
+    "lat": 42.313697,
+    "long" : -87.908027,
+    "imgURL" : "Green Oaks Bathroom.jpg",
+    "msg" : "Green Oaks Bathroom"
+  },
+  {
+    "lat": 42.228140,
+    "long" : -88.075533,
+    "imgURL" : "Hawthorn Woods Bathroom.jpg",
+    "msg" : "Hawthorn Woods Bathroom"
+  },
+  {
+    "lat": 42.187094,
+    "long" : -87.794191,
+    "imgURL" : "Highland Park Bathroom.jpg",
+    "msg" : "Highland Park Bathroom"
+  },
+  {
+    "lat": 42.17822,
+    "long" : -87.803666,
+    "imgURL" : "Highland Park Exterior.jpg",
+    "msg" : "Highland Park Exterior"
+  },
+  {
+    "lat": 41.839592,
+    "long" : -87.869936,
+    "imgURL" : "LaGrange Park Exterior.jpg",
+    "msg" : "LaGrange Park Exterior"
+  },
+  {
+    "lat": 42.212645,
+    "long" : -87.877276,
+    "imgURL" : "Lake Forest Bathroom.jpg",
+    "msg" : "Lake Forest Bathroom"
+  },
+  {
+    "lat": 42.218413,
+    "long" : -87.854563,
+    "imgURL" : "Lake Forest Exterior.jpg",
+    "msg" : "Lake Forest Exterior"
+  },
+  {
+    "lat": 42.206510,
+    "long" : -87.968158,
+    "imgURL" : "Long Grove Bathroom.jpg",
+    "msg" : "Long Grove Bathroom"
+  },
+  {
+    "lat": 42.200098,
+    "long" : -87.99742,
+    "imgURL" : "Long Grove Bathroom 1.jpg",
+    "msg" : "Long Grove Bathroom"
+  },
+  {
+    "lat": 41.773540,
+    "long" : -88.174909,
+    "imgURL" : "Naperville Bathroom.jpg",
+    "msg" : "Naperville Bathroom"
+  },
+  {
+    "lat": 41.756998,
+    "long" : -88.136897,
+    "imgURL" : "Naperville Bathroom 1.jpg",
+    "msg" : "Naperville Bathroom"
+  },
+  {
+    "lat": 41.780533,
+    "long" : -88.116322,
+    "imgURL" : "Naperville Bathroom 2.jpg",
+    "msg" : "Naperville Bathroom"
+  },
+  {
+    "lat": 41.743347,
+    "long" : -88.104022,
+    "imgURL" : "Naperville Bathroom 3.jpg",
+    "msg" : "Naperville Bathroom"
+  },
+  {
+    "lat": 41.69870,
+    "long" : -88.197398,
+    "imgURL" : "Naperville Exterior.jpg",
+    "msg" : "Naperville Exterior"
+  },
+  {
+    "lat": 42.147231,
+    "long" : -87.805188,
+    "imgURL" : "Northbrook Bathroom.jpg",
+    "msg" : "Northbrook Bathroom"
+  },
+  {
+    "lat": 42.122318,
+    "long" : -87.85075,
+    "imgURL" : "Northbrook Bathroom 1.jpg",
+    "msg" : "Northbrook Bathroom"
+  },
+  {
+    "lat": 42.109273,
+    "long" : -87.852901,
+    "imgURL" : "Northbrook Exterior.jpg",
+    "msg" : "Northbrook Exterior"
+  },
+  {
+    "lat": 42.164913,
+    "long" : -87.891566,
+    "imgURL" : "River Woods Bathroom.jpg",
+    "msg" : "River Woods Bathroom"
+  },
+  {
+    "lat": 42.270801,
+    "long" : -87.964805,
+    "imgURL" : "Vernon Hills Lower Level.jpg",
+    "msg" : "Vernon Hills Lower Level"
+  },
+  {
+    "lat": 41.836706,
+    "long" : -88.144063,
+    "imgURL" : "Wheaton Exterior.jpg",
+    "msg" : "Wheaton Exterior"
+  },
+  {
+    "lat": 42.084691,
+    "long" : -87.726086,
+    "imgURL" : "Wilmette Bathroom.jpg",
+    "msg" : "Wilmette Bathroom"
+  },
+  {
+    "lat": 42.116472,
+    "long" : -87.752702,
+    "imgURL" : "Winnetka Bathroom 5.jpg",
+    "msg" : "Winnetka Bathroom"
+  },
+  {
+    "lat": 42.116088,
+    "long" : -87.747486,
+    "imgURL" : "Winnetka Bathroom 6.jpg",
+    "msg" : "Winnetka Bathroom"
+  },
+  {
+    "lat": 42.097911,
+    "long" : -87.743832,
+    "imgURL" : "Winnetka Bathroom 7.jpg",
+    "msg" : "Winnetka Bathroom"
+  },
+  {
+    "lat": 42.096765,
+    "long" : -87.747002,
+    "imgURL" : "Winnetka Bathroom 8.jpg",
+    "msg" : "Winnetka Bathroom"
+  },
+  {
+    "lat": 42.113142,
+    "long" : -87.733664,
+    "imgURL" : "Winnetka Bathroom 8.jpg",
+    "msg" : "Winnetka Bathroom"
+  },
+  {
+    "lat": 42.097169,
+    "long" : -87.734934,
+    "imgURL" : "Winnetka Bathroom 10.jpg",
+    "msg" : "Winnetka Bathroom"
+  },
+  {
+    "lat": 42.006688,
+    "long" : -87.745223,
+    "imgURL" : "Winnetka Bathroom 11.jpg",
+    "msg" : "Winnetka Bathroom"
+  }
+]

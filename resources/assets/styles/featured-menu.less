@@ -1,0 +1,43 @@
+@import "theme";
+
+.featured-menu {
+  display: flex;
+  justify-content: space-evenly;
+  width: 100%;
+  margin-top: 25px;
+  margin-left: 10px;
+  margin-bottom: 30px;
+  z-index: 10;
+
+  .featured-menu-item {
+    display: flex;
+    align-items: center;
+    color: @text-gray;
+    margin-right: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    border-bottom: 1px solid transparent;
+
+    &.active {
+      color: @white;
+      border-bottom: 1px solid @white;
+    }
+
+    &:hover {
+      cursor: pointer;
+      color: @white;
+      border-bottom-color: @white;
+    }
+
+    transition: all .3s ease-in-out;
+  }
+}
+
+.featured-menu-mobile {
+  width: 100%;
+  /* margin-top: 40px; */
+
+  @media @md-or-smaller {
+    width: 300px;
+  }
+}

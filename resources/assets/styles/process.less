@@ -1,0 +1,179 @@
+@import "theme";
+
+.process {
+  .footer {
+    @media @lg-or-bigger {
+      margin-top: 50px;
+    }
+  }
+
+  .get-offer {
+    @media @lg-or-bigger {
+      margin-top: 100px;
+    }
+
+  }
+}
+
+.process__heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  @media @md-or-smaller {
+    text-align: center;
+  }
+}
+h2.process__heading--title {
+  color: @info-color !important;
+  margin-top: 80px;
+  @media @md-or-smaller {
+    margin-top: 40px;
+  }
+}
+.process__heading--description {
+  margin-top: 30px;
+  max-width: 350px;
+  text-align: center;
+  font-size: 14px;
+  color: #656B7E;
+
+  @media @md-or-smaller {
+    padding: 0 25px;
+  }
+}
+
+.process__slides {
+  margin-top: 50px;
+  position: relative;
+  @media @lg-or-bigger {
+    margin-top: 150px;
+    margin-bottom: 150px;
+  }
+}
+
+.process__slides--rectangle-background {
+  position: absolute;
+  left: 50%;
+  top: -10%;
+  height: 120%;
+
+  @media @md-or-smaller {
+    display: none;
+  }
+}
+.process__slides--rectangle-background-2 {
+  position: absolute;
+  left: 40%;
+  top: -5%;
+  height: 50px;
+  width: 182px;
+  background: #5F6C91;
+
+  @media @md-or-smaller {
+    display: none;
+  }
+}
+.process__slides--rectangle-dots {
+  position: absolute;
+  left: 40%;
+  top: -17%;
+
+  @media @md-or-smaller {
+    display: none;
+  }
+}
+
+.process__carousel {
+  padding: 70px 15px;
+  background: #252F4B;
+  width: 100vw;
+  position: relative;
+
+  .slider-control-bottomcenter {
+    .paging-item button {
+      opacity: .5 !important;
+      fill: white !important;
+    }
+
+    .paging-item.active button {
+      opacity: 1 !important;
+    }
+
+    @media @lg-or-bigger {
+      display: none;
+    }
+  }
+
+  @media @md-or-smaller {
+    .slider-control-centerleft,
+    .slider-control-centerright {
+      rect {
+        opacity: .8;
+        fill: black;
+      }
+    }
+  }
+
+  @media @lg-or-bigger {
+    padding: 70px 80px;
+    width: auto;
+    min-height: 500px;
+
+    .slider-control-centerleft {
+      left: 3% !important;
+    }
+    .slider-control-centerright {
+      right: 3% !important;
+    }
+  }
+}
+
+.process__slide {
+  //border: 75px solid tomato;
+}
+
+.pms__heading {
+  position: relative;
+  background: @info-color;
+  text-align: center;
+  padding: 80px 0 100px 0;
+  margin-top: 0;
+
+  @media @lg-or-bigger {
+    margin-top: 40px;
+    background-image: url("https://airoom-shared-images.s3.us-east-2.amazonaws.com/images/start-logo.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+}
+.pms__heading--dots {
+  position: absolute;
+  left: -5%;
+  top: -40%;
+
+  @media @md-or-smaller {
+    display: none;
+  }
+}
+.pms__heading--sub {
+  color: @primary-color;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+h2.pms__heading--main {
+  padding: 0 5%;
+  color: @white !important;
+
+  @media @lg-only {
+    padding: 0 15%;
+  }
+}
+
+.process__video{
+  min-height: 250px;
+  @media @md-or-bigger {
+    min-height: 500px;
+  }
+}

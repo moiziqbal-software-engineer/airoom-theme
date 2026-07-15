@@ -1,0 +1,72 @@
+@import "theme";
+
+.contact {
+  .showroom {
+    margin-top: 100px;
+  }
+}
+
+.contact__heading {
+  text-align: center;
+  margin-bottom: 20px;
+  @media @md-or-bigger {
+    margin-bottom: 40px;
+    margin-top: 80px;
+  }
+
+  h1 {
+    color: @info-color !important;
+  }
+}
+
+.contact__item {
+  text-align: center;
+  transition: transform .2s;
+  margin-bottom: 20px;
+  @media @md-or-bigger {
+    margin-bottom: 0;
+  }
+
+  &:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+  }
+}
+
+.contact__item--description {
+  margin-top: 23px;
+
+  div, a {
+    color: #616161;
+    font-size: 15px;
+  }
+
+  &:hover {
+    div, a {
+      color: @primary-color;
+    }
+
+  }
+}
+
+.contact__social-icons {
+  justify-content: space-around;
+  margin-top: 10px;
+
+  @media @md-or-bigger {
+    justify-content: center;
+  }
+}
+
+.contact__social-icon {
+  padding: 40px 0;
+  transition: transform .2s;
+
+  &:hover {
+    transform: scale(1.1);
+  }
+
+  @media @md-or-bigger {
+    padding: 40px;
+  }
+}

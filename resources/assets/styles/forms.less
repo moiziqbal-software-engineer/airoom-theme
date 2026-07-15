@@ -1,0 +1,110 @@
+@import "theme";
+
+.form, .mobile-form {
+
+  div.wpforms-container-full {
+    background: #000000 !important;
+    padding: 24px !important;
+    border-radius: 12px !important;
+
+    .wpforms-field-label, .wpforms-field-label-inline, .wpforms-title {
+      color: #ffffff !important;
+    }
+
+    .wpforms-field-sublabel {
+      color: #dddddd !important;
+    }
+
+    button[type=submit] {
+      background-color: @primary-color !important;
+      width: 100%;
+    }
+
+    .wpforms-required-label {
+      color: @primary-color !important;
+    }
+
+    .wpforms-head-container{
+      padding:0 !important;
+    }
+
+    .wpforms-field {
+      padding: 5px 0 !important;
+    }
+  }
+
+  .wpforms-container {
+
+    .wpforms-field-email input, .wpforms-field-phone input,
+    .wpforms-field-name input, .wpforms-field-text input,
+    .wpforms-field-date-time input, .wpforms-field-address input,
+    .wpforms-field-address select {
+      height: 35px;
+    }
+
+    .choices__inner{
+      min-height: 35px;
+      height: 35px;
+    }
+
+    .wpforms-field-row-block.wpforms-first.wpforms-one-half {
+      padding-right: 5px;
+    }
+
+    .wpforms-field-row-block.wpforms-one-half:not(.wpforms-first) {
+      padding-left: 5px;
+    }
+
+    .wpforms-field-address {
+
+      .wpforms-field-row{
+        margin-bottom: 10px !important;
+
+        .wpforms-field-row-block:last-child{
+          margin-bottom: 0 !important;
+        }
+
+        /*.wpforms-one-half{
+          padding-left: 0 !important;
+          padding-right: 0 !important;
+          width: 100% !important;
+        }*/
+
+        /*.wpforms-first{
+          margin-bottom: 10px !important;
+        }*/
+
+        select{
+          min-height: 35px;
+        }
+
+
+
+      }
+
+      fieldset {
+        & > div:last-child {
+          .wpforms-field-row-block {
+            width: 100%;
+            padding-right: 0;
+          }
+        }
+      }
+
+    }
+
+    /*.wpforms-field-email input, .wpforms-field-phone input,
+    .wpforms-field-name input, .wpforms-field-checkbox input,
+    .wpforms-field-text input, .wpforms-field-select select, .wpforms-field-date-time input {
+      height: 35px;
+    }*/
+  }
+
+}
+
+@media only screen and (max-width: 600px) {
+  div.wpforms-container .wpforms-form .wpforms-field:not(.wpforms-field-phone):not(.wpforms-field-select-style-modern):not(.wpforms-field-radio):not(.wpforms-field-checkbox):not(.wpforms-field-layout) {
+    overflow-x: unset !important;
+  }
+}
+

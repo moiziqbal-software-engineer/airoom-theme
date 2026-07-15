@@ -1,0 +1,67 @@
+@import 'theme';
+
+.ant-carousel .slick-list {
+  max-height: 100vh;
+}
+
+.fs-carousel__image {
+  width: calc(100% + 50px);
+  height: 100vh;
+  animation: zoom-move 20s ease-in-out infinite;
+
+  @media only screen and (max-width: @screen-xs) {
+    height: 60vh;
+  }
+
+   @media only screen and (min-width: @screen-xs) and (max-width:  @screen-lg) {
+     height: 55vh;
+   }
+
+  @media only screen and (min-width: @screen-lg) and (max-width:  @screen-xl) {
+    height: 65vh !important;
+  }
+
+  //@media only screen and (min-width: @screen-sm) and (max-width: @screen-md) {
+  //  height: 55vh;
+  //}
+  //
+  //@media only screen and (min-width: @screen-md) and (max-width: @screen-lg) {
+  //  height: 55vh;
+  //}
+
+}
+
+@keyframes zoom-move {
+  0% {
+    transform: scale(1) translateX(0px);
+  }
+  50% {
+    transform: scale(1.2) translateX(50px);
+  }
+  100% {
+    transform: scale(1) translateX(0px);
+  }
+}
+@keyframes zoom-move-mobile {
+  0% {
+    transform: scale(1) translateX(0px);
+  }
+  50% {
+    transform: scale(1.2) translateX(20px);
+  }
+  100% {
+    transform: scale(1) translateX(0px);
+  }
+}
+
+.carousel-full-screen{
+  max-height: 768px;
+  overflow: hidden;
+
+  @media only screen and (min-width: @screen-xxl) {
+
+    .ant-carousel .slick-dots-bottom {
+      bottom: 180px;
+    }
+  }
+}

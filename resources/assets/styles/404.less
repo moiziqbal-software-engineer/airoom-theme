@@ -1,0 +1,73 @@
+@import "theme";
+
+.error {
+  min-height: 100vh;
+  background: #1B1B1B !important;
+
+  .airoom-header {
+    @media @md-or-smaller {
+      background: @white;
+    }
+  }
+}
+
+.error-plug {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-top: 200px;
+
+  @media @md-or-smaller {
+    margin-top: 121px;
+  }
+
+  .error-plug__center {
+    font-style: normal;
+    font-weight: 300;
+    font-size: 176px;
+    letter-spacing: -1px;
+    color: @white;
+    margin: 0 20px;
+
+    @media @md-or-smaller {
+      font-size: 76px;
+    }
+  }
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+.error-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+  padding-bottom: 180px;
+
+  .error-info__not-found {
+    font-weight: 300;
+    font-size: 72px;
+    text-align: center;
+    letter-spacing: -1px;
+    color: @white;
+    margin-bottom: 30px;
+
+    @media @md-or-smaller {
+      font-size: 40px;
+    }
+  }
+
+  button {
+    min-width: 200px;
+  }
+
+  @media @md-or-smaller {
+    margin-top: 80px;
+    padding: 0 20px 80px 20px;
+  }
+}

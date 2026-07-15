@@ -1,0 +1,74 @@
+@import "theme";
+
+.get-offer {
+  text-align: center;
+  background: @primary-color;
+  color: @white;
+  position: relative;
+  padding: 40px 20px;
+  margin-top: 20px;
+
+  @media @lg-or-bigger {
+    margin-top: 100px;
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+
+  @media @xl-or-bigger {
+    margin-left: 15%;
+    margin-right: 15%;
+  }
+
+  @media @md-or-smaller {
+    overflow: hidden;
+  }
+}
+
+.get-offer__background-letter {
+  position: absolute;
+  right: 20px;
+  bottom: 0;
+
+  @media @md-or-smaller {
+    display: none;
+  }
+}
+
+.get-offer__background-letter-mobile {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+
+  @media @lg-or-bigger {
+    display: none;
+  }
+}
+
+.get-offer__background-dots {
+  position: absolute;
+  left: -20px;
+  top: 30%;
+
+  @media @md-or-smaller {
+    display: none;
+  }
+}
+
+.get-offer__sub-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+
+  @media @lg-or-bigger {
+    margin-bottom: 30px;
+  }
+}
+
+h1.get-offer__title {
+  color: @white !important;
+  margin-bottom: 60px;
+}
+
+.get-offer__cta {
+  padding: 0 30px;
+}

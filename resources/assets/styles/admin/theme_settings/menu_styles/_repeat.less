@@ -1,0 +1,26 @@
+.airoom-repeat-wrap {
+  .repeat-row {
+    position: relative;
+    
+    &:not(:last-child) {
+      border-bottom: solid thin lightgray;
+      padding-bottom: 15px;
+      margin-bottom: 15px;
+    }
+
+    .row-clear {
+      position: absolute;
+      right: -15px;
+      top: 0;
+      color: red;
+      cursor: pointer;
+      margin-bottom: 0 !important;
+    }
+
+    > div {
+      &:not(:last-child) {
+        margin-bottom: 25px;
+      }
+    }
+  }
+}

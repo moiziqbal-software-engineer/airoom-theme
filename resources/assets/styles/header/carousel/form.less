@@ -1,0 +1,101 @@
+.header-content-wrapper {
+
+
+  max-width: 1440px !important;
+  margin: auto;
+  position: relative;
+  z-index: 4;
+  @media screen and (max-width: 1440px) {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+  }
+
+  .title-text{
+    position: absolute;
+    left: 0;
+    bottom: 40px;
+    width: 75%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    @media screen and (min-width: 992px) and (max-width: 1300px) {
+      width: 70%;
+
+      h1.landing__main-title{
+        margin-bottom: 40px;
+      }
+
+    }
+
+    @media screen and (max-width: 991px) {
+      width: 100%;
+      flex-direction: column;
+
+      h1.landing__main-title, h2.landing__sub-title {
+        text-align: center;
+        padding-bottom: 60px;
+      }
+
+      h2.landing__sub-title {
+        margin-right: 0;
+      }
+
+    }
+
+  }
+
+  .form{
+    position: absolute;
+    right: 0;
+    bottom: -40px;
+    max-width: 25%;
+
+    @media screen and (min-width: 992px) and (max-width: 1300px) {
+      max-width: 30%;
+    }
+
+    @media screen and (max-width: 991px) {
+      display: none;
+    }
+  }
+
+  .form-mobile{
+    position: absolute;
+    display: none;
+    text-align: center;
+    bottom: 0px;
+    width: 100%;
+
+    .mobile-form{
+      display: none;
+      opacity: 0;
+      position: fixed;
+      top: 100px;
+      left:0;
+      right:0;
+      margin-left: auto;
+      margin-right: auto;
+      width: 300px;
+      text-align: left;
+
+      .modalClose {
+        position: absolute;
+        top: 25px;
+        right: 15px;
+        color: #ffffff;
+
+        a{
+          color: #ffffff;
+        }
+      }
+
+    }
+
+    @media screen and (max-width: 991px) {
+      display: block;
+    }
+  }
+
+}
+

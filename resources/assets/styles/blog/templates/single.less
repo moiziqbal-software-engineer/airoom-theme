@@ -1,0 +1,317 @@
+@import "../../theme";
+
+// Single Blog Posts
+main.single-post-template {
+  .post-header {
+    margin-bottom: 35px;
+
+    .post-header-image {
+      height: 60vh;
+      display:flex;
+      align-items: flex-end;
+      position: relative;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+
+      @media @md-or-smaller{
+        height: 50vh;
+      }
+
+      &:before {
+        content: '';
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        left: 0;
+        top:0;
+        background-color: rgba( black, 0.3s)
+      }
+
+      .wrap.container-fluid{
+        max-width: 1440px;
+        margin: 0 auto;
+        width: 90%;
+      }
+
+      > div {
+        .post-header-image-text {
+          max-width: 75%;
+          margin-bottom:50px;
+
+          .top-post-image-tag {
+            text-transform: uppercase;
+            display:inline-block;
+            border: solid thin white;
+            padding: 5px 12px;
+            margin-bottom: 10px;
+          }
+
+          &, a {
+            color: white;
+          }
+
+          @media @md-or-smaller {
+            margin-bottom: 25px;
+
+            h1 {
+              font-size: 1.5em;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .single-meta-column {
+
+    @media @md-or-smaller {
+      min-width: 100%;
+      padding-bottom: 0;
+    }
+
+    @media @md-or-bigger {
+      //padding-right: 50px;
+    }
+
+    // Top meta data
+    .meta-top-data {
+      .column-left {
+        .date {
+          font-weight: bold;
+          margin-bottom: 5px;
+          text-transform: uppercase;
+        }
+
+        .author {
+          font-weight: 100;
+          font-size: 0.9em;
+          text-transform: uppercase;
+          margin-bottom: 25px;
+        }
+      }
+
+      .column-right {
+        .read_time {
+          font-weight: 100;
+        }
+
+        .share-button {
+          display: flex;
+          align-items: center;
+          margin-top: 5px;
+
+          .material-icons {
+            font-size: 0.95em;
+            margin-right: 5px;
+          }
+
+          .share-text {
+            margin-left: 2px;
+          }
+
+        }
+      }
+
+      @media @md-or-smaller {
+        >div{
+          min-width: 100%;
+        }
+
+        div[class^=column] {
+          float: left;
+          width: 50%;
+
+          .share-button {
+            justify-content: flex-end;
+          }
+
+          &:last-of-type {
+            text-align: right;
+          }
+        }
+      }
+    }
+
+    // Related Posts
+    .related-posts {
+      @media @md-or-smaller {
+        display: none;
+      }
+
+      .relate-posts;
+    }
+
+    // Tags
+    .post-tags {
+      margin-top: 75px;
+
+      @media @md-or-smaller {
+        display: none;
+      }
+
+      h3 {
+        text-transform: uppercase;
+        padding-bottom: 5px;
+        margin-bottom:15px;
+        border-bottom: solid thin black;
+        font-size: 1em;
+        font-weight: 100;
+      }
+
+      .tags-container {
+        a {
+          display: inline-block;
+          border: solid thin @primary-color;
+          text-transform: uppercase;
+          padding: 3px 10px;
+          font-size: 0.85em;
+          letter-spacing: 0.05em;
+          margin: 0 10px 10px 0;
+        }
+      }
+    }
+  }
+
+  // Blog content section
+  .single-content-section {
+
+    @media @md-or-smaller{
+      min-width: 100%;
+      padding-top: 0;
+    }
+
+    .elementor-element-populated {
+      padding: 0 !important;
+    }
+  }
+
+  // Comment section
+  .single-comments-section {
+    .related-posts-mobile {
+      display:none;
+      margin-top: 0 !important;
+
+      @media @md-or-smaller{
+        display: block;
+      }
+
+      .relate-posts;
+    }
+
+    .airoom-comments-section {
+      h3 {
+        border-top: solid thin black;
+        padding-top: 10px;
+        text-transform: uppercase;
+        font-size: 1.15em;
+      }
+
+      .comments-container {
+        margin-bottom: 50px;
+
+        .comment-list {
+          list-style: none;
+          margin: 0;
+          padding: 0;
+
+          .comment-body {
+            position: relative;
+            margin-bottom: 35px;
+
+            footer {
+              width: 100%;
+
+              > div {
+                display: inline-block;
+
+                &.comment-metadata {
+                  margin-left: 5px;
+                  padding-left: 10px;
+                  position: relative;
+
+                  &:before {
+                    content: '';
+                    top: 50%;
+                    left: 0;
+                    transform: translateY(-50%);
+                    width: 1px;
+                    background-color: black;
+                    height: 50%;
+                    position: absolute;
+                  }
+                }
+              }
+
+              img {
+                position: absolute;
+                top:0;
+                left: -50px;
+                border-radius: 50%;
+              }
+
+              .says {
+                display:none;
+              }
+            }
+
+            .comment-content {
+              margin-top: 8px;
+            }
+
+            .reply {
+              position: absolute;
+              top: 0;
+              right: 0;
+
+              a {
+                text-transform: uppercase;
+                color: rgba( black, 0.5);
+              }
+            }
+          }
+
+          .children {
+            list-style: none;
+            margin:0 0 0 50px;
+            padding:0;
+          }
+        }
+
+        .reply-form {
+          background-color: lighten(@airoom_grey, 5%);
+          border-radius: 3px;
+          padding: 15px;
+          margin-bottom: 25px;
+          position: relative;
+
+          h4 {
+            font-size: 1.25em;
+            margin-bottom: 15px;
+          }
+
+          .cancel-form {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            font-size: 0.85em;
+            cursor: pointer;
+            text-transform: uppercase;
+          }
+
+          .formStyling;
+        }
+
+        .comments-pagination {
+          margin-top: 25px;
+
+          .pagination;
+        }
+      }
+
+      .form-comments-container{
+        .formStyling;
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "entries": {
+    "script": [
+      "js/main.js",
+      "js/admin/admin.js"
+    ],
+    "css": [
+      "css/main.css"
+    ]
+  }
+}

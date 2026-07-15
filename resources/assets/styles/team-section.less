@@ -1,0 +1,127 @@
+@import "theme";
+
+.team-section {
+  position: relative;
+  padding-top: 40px;
+
+  // @media @sm-or-bigger {
+  //   padding: 90px 70px;
+  // }
+
+  &.dark-background {
+    margin-top: 90px;
+    background: #D4D8E2;
+  }
+
+}
+
+.team__carousel {
+  .slider-frame {
+    @media @sm-or-smaller {
+      height: 350px !important;
+      width: 325px;
+    }
+  }
+
+  .slider-control-centerright,
+  .slider-control-centerleft {
+    display: none;
+  }
+
+  .slider-control-bottomcenter {
+    bottom: -10% !important;
+  }
+}
+
+.team-section__heading {
+  display: flex;
+  padding: 0 20px;
+
+  h1 {
+    width: 100%;
+    color: @info-color !important;
+    margin-bottom: 0;
+  }
+
+  @media @xs-only {
+    text-align: center !important;
+  }
+}
+
+.team-section__description {
+  font-weight: normal;
+  font-size: 14px;
+  line-height: 160%;
+  color: #656B7E;
+  padding: 20px;
+
+  @media @xs-only {
+    text-align: center;
+    margin-top: 25px;
+  }
+}
+
+
+//Person
+.person {
+  position: relative;
+  height: 320px;
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  // cursor: pointer;
+
+  &:hover {
+    box-shadow: 0px 0px 12px 3px rgba(99,97,99,1);
+  }
+
+  @media @lg-or-bigger {
+    height: 470px;
+  }
+}
+
+.person__image {
+  position: absolute !important;
+  width: 100%;
+  height: 320px;
+  @media @lg-or-bigger {
+    height: 470px;
+  }
+}
+
+.person__image--overlay {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  background: linear-gradient(0.74deg, #000000 0%, rgba(21, 26, 68, 0) 50%);
+}
+
+h4.person__title,
+h2.person__name,
+.person__description {
+  z-index: 0;
+  padding-left: 30px;
+  padding-right: 30px;
+  color: @white !important;
+}
+
+h4.person__title {
+  @media @md-or-smaller {
+    font-size: 14px !important;
+  }
+}
+h2.person__name {
+  margin-top: 0 !important;
+  font-size: 28px !important;
+  @media @md-or-smaller {
+    font-size: 16px !important;
+  }
+}
+.person__description {
+  padding-bottom: 15px;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 14px;
+  line-height: 160%;
+}
